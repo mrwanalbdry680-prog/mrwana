@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mrwanalbdry | شركة مروان البدري للطاقة الشمسية</title>
+<meta name="description" content="تركيب منظومات الطاقة الشمسية للمنازل والمزارع والشركات مع ضمان 5 سنوات.">
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0B2D6B;--blue:#007BFF;--green:#28A745;--gold:#F5A623;--mist:#E8EDF5}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:'Cairo',sans-serif;color:var(--navy);background:#fff}
+.btn{display:inline-block;padding:.7rem 1.6rem;border-radius:999px;font-weight:700;transition:transform .2s,box-shadow .2s;cursor:pointer;border:0}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.btn-gold{background:var(--gold);color:var(--navy)}
+.btn-green{background:var(--green);color:#fff}
+.btn-navy{background:var(--navy);color:#fff}
+.hero{background:linear-gradient(115deg,#fff 0%,#eaf3ff 45%,var(--blue) 100%)}
+.ribbon{background:linear-gradient(90deg,var(--navy),var(--blue) 60%,var(--green))}
+.card{background:#fff;border:1px solid var(--mist);border-radius:1.25rem}
+.chip{padding:.45rem 1.2rem;border-radius:999px;background:var(--mist);font-weight:700;cursor:pointer;border:0;color:var(--navy)}
+.chip.active{background:var(--navy);color:#fff}
+.proj{border-radius:1.25rem;overflow:hidden;color:#fff;min-height:200px;display:flex;flex-direction:column;justify-content:flex-end;padding:1.25rem;position:relative}
+.proj.hide{display:none}
+.proj .ico{position:absolute;top:1rem;left:1rem;font-size:2.5rem;opacity:.9}
+.g-res{background:linear-gradient(160deg,var(--blue),var(--navy))}
+.g-com{background:linear-gradient(160deg,var(--navy),#16407f 60%,var(--gold))}
+.g-agr{background:linear-gradient(160deg,var(--green),var(--navy))}
+@keyframes rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+.intro{animation:rise .8s ease both}
+@media (prefers-reduced-motion:reduce){.intro{animation:none}html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<!-- الهيدر -->
+<header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-[var(--mist)]">
+  <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-4">
+    <a href="#top" class="flex items-center gap-2"><img src="logo.png" alt="شعار مروان البدري للطاقة الشمسية" class="h-11 w-auto"></a>
+    <nav class="hidden md:flex gap-6 font-semibold">
+      <a href="#solutions" class="hover:text-[var(--blue)]">حلولنا</a>
+      <a href="#packages" class="hover:text-[var(--blue)]">الباقات</a>
+      <a href="#projects" class="hover:text-[var(--blue)]">مشاريعنا</a>
+      <a href="#quote" class="hover:text-[var(--blue)]">اتصل بنا</a>
+    </nav>
+    <a href="#quote" class="btn btn-gold text-sm md:text-base">اطلب عرض سعر</a>
+  </div>
+</header>
+
+<main id="top">
+<!-- البانر الرئيسي -->
+<section class="hero">
+  <div class="max-w-6xl mx-auto px-4 py-12 md:py-20 grid md:grid-cols-2 gap-10 items-center">
+    <div class="intro">
+      <h1 class="text-4xl md:text-5xl font-black leading-tight">طاقة نظيفة .. <br>نحو مستقبل أكثر إشراقاً</h1>
+      <p class="mt-5 text-lg md:text-xl max-w-md leading-relaxed">نصمم وننفذ منظومات الطاقة الشمسية للمنازل والمزارع والشركات، بضمان 5 سنوات وخدمة صيانة بعد التركيب.</p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href="#quote" class="btn btn-gold">اطلب عرض سعر</a>
+        <a href="#packages" class="btn btn-navy">شاهد الباقات</a>
+      </div>
+    </div>
+    <div class="bg-white rounded-3xl p-6 shadow-xl">
+      <img src="logo.png" alt="مروان البدري للطاقة الشمسية" class="w-full h-auto">
+    </div>
+  </div>
+</section>
+
+<!-- حلولنا -->
+<section id="solutions" class="py-16 bg-white">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="text-3xl font-black text-center">حلولنا في الطاقة الشمسية</h2>
+    <p class="text-center mt-2 opacity-80">أربع خدمات تغطي احتياجك من الدراسة حتى الصيانة</p>
+    <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <div class="card p-6"><div class="text-4xl">🏠</div><h3 class="mt-3 text-xl font-bold">منظومات منزلية</h3><p class="mt-2 text-sm leading-relaxed opacity-80">كهرباء مستمرة للمنزل وتقليل الاعتماد على المولدات.</p></div>
+      <div class="card p-6"><div class="text-4xl">🌾</div><h3 class="mt-3 text-xl font-bold">ضخ مياه للمزارع</h3><p class="mt-2 text-sm leading-relaxed opacity-80">مضخات تعمل بالشمس لري المزارع بدون وقود.</p></div>
+      <div class="card p-6"><div class="text-4xl">🏢</div><h3 class="mt-3 text-xl font-bold">حلول الشركات</h3><p class="mt-2 text-sm leading-relaxed opacity-80">منظومات للمصانع والمكاتب والمحلات لخفض تكلفة التشغيل.</p></div>
+      <div class="card p-6"><div class="text-4xl">🔧</div><h3 class="mt-3 text-xl font-bold">صيانة وتخزين</h3><p class="mt-2 text-sm leading-relaxed opacity-80">صيانة دورية وبطاريات تخزين لتعمل منظومتك ليلاً.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- الباقات -->
+<section id="packages" class="py-16 bg-[var(--mist)]">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="text-3xl font-black text-center">باقات الطاقة الشمسية</h2>
+    <p class="text-center mt-2 opacity-80">الأسعار تقريبية وتتحدد نهائياً بعد المعاينة</p>
+    <div class="mt-10 grid md:grid-cols-3 gap-6 items-stretch">
+
+      <div class="card p-7 flex flex-col">
+        <h3 class="text-2xl font-black">الباقة المنزلية</h3>
+        <p class="mt-1 opacity-80">للمنازل والشقق</p>
+        <div class="mt-4 text-4xl font-black">3 كيلوواط <span class="text-base font-semibold opacity-70">/ يبدأ من 2,500$</span></div>
+        <ul class="mt-5 space-y-2 flex-1">
+          <li>✔ 6 ألواح شمسية</li><li>✔ انفرتر هجين 3 كيلوواط</li><li>✔ بطارية ليثيوم 5 كيلوواط ساعة</li><li>✔ تركيب وتشغيل كامل</li><li>✔ ضمان 5 سنوات</li>
+        </ul>
+        <button class="btn btn-navy mt-6" data-pkg="الباقة المنزلية">اطلب الباقة</button>
+      </div>
+
+      <div class="card p-7 flex flex-col relative border-2 md:scale-105 shadow-xl" style="border-color:var(--gold)">
+        <span class="absolute -top-4 right-1/2 translate-x-1/2 bg-[var(--gold)] px-5 py-1 rounded-full font-black text-sm whitespace-nowrap">⭐ الأكثر طلباً</span>
+        <h3 class="text-2xl font-black">باقة المزرعة</h3>
+        <p class="mt-1 opacity-80">ضخ مياه وري</p>
+        <div class="mt-4 text-4xl font-black">7.5 حصان <span class="text-base font-semibold opacity-70">/ يبدأ من 6,000$</span></div>
+        <ul class="mt-5 space-y-2 flex-1">
+          <li>✔ 16 لوحاً شمسياً</li><li>✔ انفرتر ضخ مباشر</li><li>✔ مضخة غاطسة</li><li>✔ حماية من الجفاف والصواعق</li><li>✔ ضمان 5 سنوات</li>
+        </ul>
+        <button class="btn btn-gold mt-6" data-pkg="باقة المزرعة">اطلب الباقة</button>
+      </div>
+
+      <div class="card p-7 flex flex-col">
+        <h3 class="text-2xl font-black">باقة الشركات</h3>
+        <p class="mt-1 opacity-80">للمصانع والمكاتب والمحلات</p>
+        <div class="mt-4 text-4xl font-black">10 كيلوواط <span class="text-base font-semibold opacity-70">/ يبدأ من 9,000$</span></div>
+        <ul class="mt-5 space-y-2 flex-1">
+          <li>✔ 20 لوحاً شمسياً</li><li>✔ انفرتر ثلاثي الأطوار</li><li>✔ بطاريات تخزين قابلة للتوسعة</li><li>✔ مراقبة الأداء عن بعد</li><li>✔ ضمان 5 سنوات</li>
+        </ul>
+        <button class="btn btn-navy mt-6" data-pkg="باقة الشركات">اطلب الباقة</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- الإنجازات والضمان -->
+<section class="ribbon text-white py-10">
+  <div class="max-w-6xl mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+    <div><div class="text-4xl font-black">5 سنوات</div><div>ضمان على المنظومة</div></div>
+    <div><div class="text-4xl font-black">+150</div><div>منظومة منفذة</div></div>
+    <div><div class="text-4xl font-black">24/7</div><div>دعم عبر واتساب</div></div>
+    <div><div class="text-4xl font-black">100%</div><div>طاقة نظيفة</div></div>
+  </div>
+</section>
+
+<!-- مشاريعنا -->
+<section id="projects" class="py-16 bg-white">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="text-3xl font-black text-center">مشاريعنا المنفذة</h2>
+    <div id="filters" class="mt-6 flex flex-wrap justify-center gap-2">
+      <button class="chip active" data-f="all">الكل</button>
+      <button class="chip" data-f="res">سكني</button>
+      <button class="chip" data-f="com">تجاري</button>
+      <button class="chip" data-f="agr">زراعي</button>
+    </div>
+    <div id="gallery" class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <article class="proj g-res" data-c="res"><span class="ico">🏠</span><h3 class="font-bold text-lg">فيلا سكنية 5 كيلوواط</h3><p class="text-sm opacity-90">منظومة هجينة مع بطاريات ليثيوم</p></article>
+      <article class="proj g-agr" data-c="agr"><span class="ico">🌾</span><h3 class="font-bold text-lg">مزرعة خضروات 10 حصان</h3><p class="text-sm opacity-90">ضخ مياه مباشر بدون وقود</p></article>
+      <article class="proj g-com" data-c="com"><span class="ico">🏢</span><h3 class="font-bold text-lg">مبنى مكاتب 15 كيلوواط</h3><p class="text-sm opacity-90">خفض فاتورة التشغيل بشكل ملحوظ</p></article>
+      <article class="proj g-res" data-c="res"><span class="ico">🏡</span><h3 class="font-bold text-lg">منزل عائلي 3 كيلوواط</h3><p class="text-sm opacity-90">كهرباء على مدار الساعة</p></article>
+      <article class="proj g-agr" data-c="agr"><span class="ico">💧</span><h3 class="font-bold text-lg">مشروع ري بالتنقيط</h3><p class="text-sm opacity-90">مضخة غاطسة مع حماية كاملة</p></article>
+      <article class="proj g-com" data-c="com"><span class="ico">🏭</span><h3 class="font-bold text-lg">ورشة صناعية 20 كيلوواط</h3><p class="text-sm opacity-90">منظومة ثلاثية الأطوار</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- نموذج الطلب -->
+<section id="quote" class="py-16 bg-[var(--mist)]">
+  <div class="max-w-5xl mx-auto px-4 grid md:grid-cols-5 gap-8">
+    <div class="md:col-span-2">
+      <h2 class="text-3xl font-black">اطلب استشارة وعرض سعر</h2>
+      <p class="mt-3 leading-relaxed opacity-90">املأ النموذج وسيصلك الطلب عبر واتساب مباشرة، ونرد عليك بعرض مناسب لاحتياجك.</p>
+      <ul class="mt-6 space-y-3 font-semibold">
+        <li>📞 <a href="tel:+249921793035" dir="ltr">+249 92 179 3035</a></li>
+        <li>💬 <a href="https://wa.me/249921793035" target="_blank" rel="noopener" class="underline">راسلنا على واتساب</a></li>
+        <li>✉️ <a href="mailto:info@mrwanalbdry.com" dir="ltr">info@mrwanalbdry.com</a></li>
+        <li>📍 السودان</li>
+      </ul>
+    </div>
+    <form id="quoteForm" class="card p-6 md:col-span-3 grid gap-4">
+      <label class="grid gap-1 font-semibold">الاسم
+        <input required name="name" class="border border-[var(--mist)] bg-[var(--mist)]/40 rounded-xl px-4 py-3 font-normal" placeholder="اسمك الكامل">
+      </label>
+      <label class="grid gap-1 font-semibold">رقم الهاتف
+        <input required name="phone" type="tel" dir="ltr" class="border border-[var(--mist)] bg-[var(--mist)]/40 rounded-xl px-4 py-3 font-normal text-right" placeholder="+249...">
+      </label>
+      <label class="grid gap-1 font-semibold">نوع الباقة
+        <select id="pkg" name="pkg" class="border border-[var(--mist)] bg-[var(--mist)]/40 rounded-xl px-4 py-3 font-normal">
+          <option>استشارة عامة</option><option>الباقة المنزلية</option><option>باقة المزرعة</option><option>باقة الشركات</option>
+        </select>
+      </label>
+      <label class="grid gap-1 font-semibold">تفاصيل إضافية
+        <textarea name="msg" rows="3" class="border border-[var(--mist)] bg-[var(--mist)]/40 rounded-xl px-4 py-3 font-normal" placeholder="مثال: أجهزة المنزل، مساحة المزرعة، الموقع"></textarea>
+      </label>
+      <button type="submit" class="btn btn-green text-lg">أرسل الطلب عبر واتساب</button>
+      <p id="done" class="hidden text-center font-semibold text-[var(--green)]" role="status">تم فتح واتساب، أرسل الرسالة لإتمام الطلب.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<!-- الفوتر -->
+<footer class="bg-[var(--navy)] text-white">
+  <div class="max-w-6xl mx-auto px-4 py-10 grid md:grid-cols-3 gap-8 items-center">
+    <div class="bg-white rounded-2xl p-3 w-48"><img src="logo.png" alt="مروان البدري للطاقة الشمسية" class="w-full h-auto"></div>
+    <div class="flex flex-wrap gap-x-6 gap-y-2 font-semibold">
+      <a href="#solutions">حلولنا</a><a href="#packages">الباقات</a><a href="#projects">مشاريعنا</a><a href="#quote">اطلب عرض سعر</a>
+    </div>
+    <div class="space-y-1">
+      <div dir="ltr" class="text-right">+249 92 179 3035</div>
+      <div dir="ltr" class="text-right">info@mrwanalbdry.com</div>
+    </div>
+  </div>
+  <div class="text-center text-sm py-4 border-t border-white/15">© <span id="yr"></span> mrwanalbdry - جميع الحقوق محفوظة</div>
+</footer>
+
+<a href="https://wa.me/249921793035" target="_blank" rel="noopener" aria-label="واتساب" class="fixed bottom-5 left-5 z-50 w-14 h-14 rounded-full bg-[var(--green)] text-white text-2xl grid place-items-center shadow-lg">💬</a>
+
+<script>
+document.getElementById('yr').textContent=new Date().getFullYear();
+
+// أزرار اطلب الباقة: تنتقل للنموذج وتختار الباقة
+document.querySelectorAll('[data-pkg]').forEach(b=>b.addEventListener('click',()=>{
+  document.getElementById('pkg').value=b.dataset.pkg;
+  document.getElementById('quote').scrollIntoView({behavior:'smooth'});
+}));
+
+// فلترة المشاريع
+const chips=document.querySelectorAll('#filters .chip');
+chips.forEach(c=>c.addEventListener('click',()=>{
+  chips.forEach(x=>x.classList.remove('active'));c.classList.add('active');
+  document.querySelectorAll('#gallery .proj').forEach(p=>{
+    p.classList.toggle('hide',c.dataset.f!=='all'&&p.dataset.c!==c.dataset.f);
+  });
+}));
+
+// إرسال النموذج عبر واتساب
+document.getElementById('quoteForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  const f=new FormData(e.target);
+  const t=`طلب جديد من الموقع%0Aالاسم: ${f.get('name')}%0Aالهاتف: ${f.get('phone')}%0Aالباقة: ${f.get('pkg')}%0Aالتفاصيل: ${f.get('msg')||'-'}`;
+  window.open('https://wa.me/249921793035?text='+encodeURIComponent(decodeURIComponent(t)),'_blank');
+  document.getElementById('done').classList.remove('hidden');
+});
+</script>
+</body>
+</html>
